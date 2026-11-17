@@ -9,7 +9,8 @@ description: Qué es cada parte de la interfaz y dónde está lo que busca.
 
 Pantalla completa del listado de Órdenes, con el menú lateral desplegado. Numerar sobre la imagen:
 1 menú lateral · 2 breadcrumb con botón de ayuda · 3 buscador · 4 filtro avanzado · 5 toolbar de
-acciones · 6 tabla · 7 paginado · 8 menú de usuario.
+acciones · 6 tabla · 7 paginado · 8 menú de usuario · 9 botón de soporte (auriculares) · 10 botón del
+asistente.
 {% endhint %}
 
 | | Para qué sirve |
@@ -22,6 +23,8 @@ acciones · 6 tabla · 7 paginado · 8 menú de usuario.
 | **6. Tabla** | Los datos. Cada fila tiene su propio menú de acciones. |
 | **7. Paginado** | Cuántos registros ve por página y cómo avanza. |
 | **8. Menú de usuario** | Perfil, cambio de tienda, idioma y cierre de sesión. |
+| **9. Soporte** | El ícono de auriculares, arriba a la derecha. Le escribe al equipo de soporte de su cuenta. Ver [Contactar a soporte](../acerca-de/soporte.md). |
+| **10. Asistente** | El botón flotante, abajo a la derecha. Ver [El asistente](../comunes/asistente.md). |
 
 ## Dos atajos que valen la pena
 

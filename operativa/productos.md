@@ -32,6 +32,7 @@ publicación y el toolbar.
 | | |
 |---|---|
 | [Crear y editar](productos/editar.md) | Alta y modificación de productos. |
+| [Asistente de producto](productos/asistente.md) | Completar datos con IA, revisando cada cambio. |
 | [Stock y precios](productos/stock.md) | Existencias, precios y cómo se sincronizan. |
 | [Publicar en un canal](productos/publicar.md) | Mandar el producto a una tienda o marketplace. |
 | [Valores de atributos](atributos.md) | Traducir sus valores a lo que espera cada canal. |
@@ -39,4 +40,5 @@ publicación y el toolbar.
 | [Multimedia](multimedia.md) | Fotos y videos del producto. |
 
 Para cargar muchos productos de una vez, use
-[Importar](../comunes/importar-exportar.md) o [Gestión masiva](cargas-masivas.md).
+[Importar](../comunes/importar-exportar.md). Para sincronizar o eliminar muchos a la vez, arme un
+[Paquete de procesamiento](cargas-masivas.md#paquete-de-procesamiento).

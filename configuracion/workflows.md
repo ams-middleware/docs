@@ -55,7 +55,8 @@ Algunas se detienen en el primer fallo, a propósito:
 - **Las que ya hicieron algo fuera de la plataforma.** Si el courier ya generó el retiro, repetir la
   etapa generaría una segunda etiqueta.
 
-En esos casos corrija lo que falla y vuelva a lanzar la etapa desde la pestaña **Workflow**.
+En esos casos corrija lo que falla y reintente, o decida seguir sin esa etapa. Ver
+[Cuando una etapa falla](../operativa/ordenes/etapa-fallida.md).
 
 {% hint style="warning" %}
 ⚠️ Forzar el estado desde [Estados](../operativa/ordenes/estados.md) **saltea las etapas

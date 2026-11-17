@@ -36,6 +36,12 @@ impacta en publicaciones activas con ventas en curso. Revise dos veces antes de 
 [actualización masiva](../../comunes/acciones-masivas.md).
 {% endhint %}
 
+{% hint style="info" %}
+🔗 ¿Su sistema (ERP, depósito) actualiza stock y precio automáticamente? Puede hacerlo por API, de a lotes de hasta
+300 productos: vea [Actualizar stock y precio](https://docs.e-middleware.dev/public-api/productos#actualizar-stock-y-precio)
+en la documentación técnica.
+{% endhint %}
+
 ## Cuándo se sincroniza
 
 La sincronización de stock corre sola, de forma periódica, según lo configurado en cada

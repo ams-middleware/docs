@@ -5,7 +5,8 @@ description: Imágenes y videos de los productos.
 # Multimedia
 
 Las imágenes se cargan una vez y la plataforma genera las versiones que cada canal necesita. Usted
-sube la mejor calidad que tenga; el recorte y el tamaño se resuelven solos.
+sube la mejor calidad que tenga; el recorte y el tamaño se resuelven solos. Qué controles pasa cada
+imagen y cómo queda en cada canal: [Cómo se procesan las imágenes](multimedia/tratamiento.md).
 
 ## Cargar
 
@@ -26,8 +27,8 @@ El **orden** de las imágenes es el que van a ver los compradores. La primera es
 que aparece en los listados del canal.
 
 {% hint style="info" %}
-💡 Suba la imagen más grande que tenga. Achicar sale bien; agrandar, no. Los canales rechazan
-imágenes por debajo de su mínimo.
+💡 Suba la imagen más grande que tenga. La plataforma agranda las fotos chicas para llenar el tamaño
+del canal, pero al agrandar se pierde nitidez.
 {% endhint %}
 
 {% hint style="warning" %}

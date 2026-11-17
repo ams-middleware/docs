@@ -18,22 +18,26 @@
   * [Selección múltiple y acciones masivas](comunes/acciones-masivas.md)
   * [Importar y exportar](comunes/importar-exportar.md)
   * [Procesos en segundo plano](comunes/procesos.md)
+  * [El asistente](comunes/asistente.md)
 
 ## Operativa diaria
 
 * [📦 Órdenes](operativa/ordenes.md)
   * [Crear una orden](operativa/ordenes/crear.md)
   * [Detalle de la orden](operativa/ordenes/detalle.md)
+  * [Cuando una etapa falla](operativa/ordenes/etapa-fallida.md)
   * [Estados de una orden](operativa/ordenes/estados.md)
   * [Cambios, devoluciones y cancelaciones](operativa/ordenes/postventa.md)
   * [Campos personalizados](operativa/campos-personalizados.md)
 * [🏷️ Productos](operativa/productos.md)
   * [Crear y editar un producto](operativa/productos/editar.md)
+  * [Asistente de producto](operativa/productos/asistente.md)
   * [Stock y precios](operativa/productos/stock.md)
   * [Publicar en un canal](operativa/productos/publicar.md)
   * [Valores de atributos](operativa/atributos.md)
   * [Mapeos de categoría](operativa/mapeo-de-categorias.md)
   * [Multimedia](operativa/multimedia.md)
+    * [Cómo se procesan las imágenes](operativa/multimedia/tratamiento.md)
 * [🔌 Conectores](operativa/conectores.md)
 * [🗂️ Gestión masiva](operativa/cargas-masivas.md)
 * [👥 Clientes](operativa/clientes.md)
@@ -64,6 +68,7 @@
     * [Variantes Magento](acerca-de/preguntas-frecuentes-middleware/variantes-magento.md)
   * [Atajos rápidos](acerca-de/atajos-rapidos.md)
   * [Monitor de conexión](acerca-de/monitor-de-red.md)
+  * [Contactar a soporte](acerca-de/soporte.md)
   * [Novedades](acerca-de/versiones.md)
 
 ## Para desarrolladores

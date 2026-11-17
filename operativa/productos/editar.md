@@ -7,7 +7,8 @@ description: Alta y modificación de un producto.
 1. **Nuevo producto** en el toolbar.
 2. **Información general** — nombre, descripción, marca y **SKU**.
 3. **Categoría** — define qué atributos le va a pedir el formulario.
-4. **Atributos** — complete los que correspondan a esa categoría.
+4. **Atributos** — complete los que correspondan a esa categoría. El
+   [asistente](asistente.md) puede proponérselos a partir de una página o de un texto.
 5. **Multimedia** — sume las imágenes. Ver [Multimedia](../multimedia.md).
 6. Guarde.
 

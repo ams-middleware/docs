@@ -27,7 +27,7 @@ personales del comprador.
 
 {% hint style="info" %}
 💡 La pestaña **Workflow** es la primera que hay que mirar cuando una orden "no avanza": muestra en
-qué etapa quedó trabada y con qué error.
+qué etapa quedó trabada y con qué error. Qué hacer después: [Cuando una etapa falla](etapa-fallida.md).
 {% endhint %}
 
 ## Acciones

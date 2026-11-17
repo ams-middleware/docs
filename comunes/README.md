@@ -16,6 +16,7 @@ de repetirlo en cada módulo, está explicado una sola vez en estas páginas.
 | [Acciones masivas](acciones-masivas.md) | Hacer lo mismo sobre muchos registros a la vez. |
 | [Importar y exportar](importar-exportar.md) | Sacar datos a Excel o cargarlos desde un archivo. |
 | [Procesos en segundo plano](procesos.md) | Entender qué pasó con una sincronización o una carga. |
+| [El asistente](asistente.md) | Pedirle filtros, exportaciones, acciones o ayuda de soporte. |
 
 {% hint style="info" %}
 💡 Si en un módulo algo se comporta distinto a lo que dice acá, la página de ese módulo lo aclara.
