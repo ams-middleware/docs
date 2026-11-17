@@ -64,8 +64,8 @@ equivocarse o tomar un dato incorrecto de la página.
   en el chat o pruebe con otra URL.
 - **Consulta los datos del sistema con sus permisos:** ficha del producto, variaciones, conectores, historial y requisitos de publicación. No puede ver las imágenes en sí.
 - **Puede decir qué le falta para publicar en un conector,** pero eso no garantiza que la plataforma acepte la publicación.
-- **Puede proponer acciones, como activar o desactivar el producto en un conector.** Nada se aplica hasta que usted apriete **Confirmar** en la tarjeta. La tarjeta resume lo que va a hacer; lo que se envía exactamente queda en **Ver detalle técnico**. Por ahora no cambia precio ni stock, ni elimina productos. Ver [El asistente](../../comunes/asistente.md).
-- **No busca en internet.** Para datos que el producto todavía no tiene, necesita una URL o el texto.
+- **Puede proponer acciones, como activar o desactivar el producto en un conector.** Nada se aplica hasta que usted apriete **Confirmar** en la tarjeta. La tarjeta resume lo que va a hacer; lo que se envía exactamente queda en **Ver detalle técnico**. También puede cambiar el precio y el stock, con la misma tarjeta; en un producto base el cambio alcanza a todas sus variaciones. No elimina productos. Ver [El asistente](../../comunes/asistente.md).
+- **Puede buscar en internet** datos del producto (marca, modelo, características) y le cita los sitios de donde los tomó. Nunca busca con datos de su empresa ni de sus clientes. Si encuentra poco, pásele una URL o el texto de la ficha.
 - **Use fuentes autorizadas.** Tome datos de su propia tienda o de marcas con las que trabaja.
 - **No aplica desde el chat.** Escribir "aplicá" no cambia nada: la aprobación es siempre con el botón.
 - **Otro usuario lo está editando.** Puede ver la propuesta, pero no aplicarla.
