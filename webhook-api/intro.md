@@ -6,7 +6,7 @@ description: >-
 
 # Intro
 
-**Webhook-API** es el punto de entrada de los eventos que llegan desde afuera. Mientras [Public-API](../public-api/intro.md) es el servicio que *usted consulta*, Webhook-API es el que *la plataforma externa llama* cuando algo cambia de su lado: una orden nueva, un pago acreditado, un cambio de estado, un mensaje entrante.
+**Webhook-API** recibe eventos de plataformas externas. El contrato actual incluye notificaciones de MercadoLibre y mensajes de WhatsApp/Meta; no ofrece un callback genérico por conector.
 
 ## URL base
 
@@ -19,25 +19,24 @@ description: >-
 
 | Método | Ruta | Para qué |
 | --- | --- | --- |
-| `POST` | `/v3/callback/{connector_uid}` | Callback genérico. El `connector_uid` identifica de qué conector viene el evento |
-| `GET` | `/v3/callback/{connector_uid}` | Verificación del endpoint, cuando la plataforma la exige antes de enviar eventos |
-| `POST` | `/v3/callback/mercadolibre` | Notificaciones de MercadoLibre, que usa un formato propio |
-| `GET` · `POST` | `/v1/meta/whatsapp` | Verificación y recepción de mensajes de WhatsApp (Meta) |
+| `POST` | `/v3/callback/mercadolibre` | Notificaciones de MercadoLibre. Órdenes y etiquetas se buscan en segundo plano. |
+| `GET` | `/v1/meta/whatsapp/{connector_uid}` | Verificación del webhook mediante challenge de Meta. |
+| `POST` | `/v1/meta/whatsapp/{connector_uid}` | Recepción de mensajes de texto de WhatsApp. |
 
 ## Cómo se configura
 
-La URL del webhook se carga **en la plataforma externa**, apuntando al conector correspondiente:
+Para WhatsApp/Meta, cargar esta URL en la configuración del webhook:
 
 ```
-https://webhook.e-middleware.ar/v3/callback/SU_CONECTOR
+https://webhook.e-middleware.ar/v1/meta/whatsapp/SU_CONECTOR
 ```
 
-El equipo de E-MW le indica el `connector_uid` que corresponde a su integración.
+El equipo de E-MW indica el `connector_uid` y el token de verificación que corresponden a la integración.
 
 ## Qué mirar
 
-* **El middleware responde rápido y procesa después.** Un `200` significa "recibí el evento", no "ya lo procesé". Si la plataforma espera confirmación de procesamiento, hay que consultarla aparte.
-* **Los eventos pueden llegar repetidos.** Las plataformas reintentan ante cualquier duda; el middleware descarta los duplicados, pero conviene saberlo si audita del otro lado.
+* **La recepción es asíncrona.** Un `200` confirma que se recibió la notificación; no confirma el resultado de la operación posterior.
+* **Las plataformas pueden repetir eventos.** La respuesta y el tratamiento de repeticiones dependen de cada integración.
 * Cada plataforma define su propio formato de cuerpo y su propio esquema de verificación. Consulte con el equipo de E-MW al dar de alta un conector nuevo.
 
-> Referencia detallada de cada formato en preparación.
+El contrato OpenAPI del servicio está disponible en [`/docs.json`](https://webhook.e-middleware.ar/docs.json) y [`/docs.yaml`](https://webhook.e-middleware.ar/docs.yaml). La guía detallada de payloads por plataforma está en preparación.

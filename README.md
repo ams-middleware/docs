@@ -1,14 +1,14 @@
 ---
 description: >-
-  Documentación técnica de los servicios públicos del ecosistema E-MW: cómo
-  conectarse, autenticarse y operar desde su propio sistema.
+  Guías para integrar Public API y Webhook API, con una referencia de alcance
+  para la API interna de administración.
 ---
 
 # Bienvenido
 
 Esta es la documentación técnica de **E-MW**, pensada para los equipos de desarrollo que integran un sistema externo con el middleware.
 
-Acá encontrará únicamente los **servicios públicos**: los que exponen una interfaz para que su plataforma —tienda, ERP, marketplace o desarrollo propio— consuma o alimente datos. Los servicios internos del ecosistema no se documentan porque no son accesibles desde afuera.
+Acá encontrará la documentación de integración externa y una referencia de alcance para la API interna. Las credenciales y la URL de cada ambiente las entrega el equipo de E-MW.
 
 {% hint style="info" %}
 ¿Busca cómo se usa el panel? Eso está en el [manual de usuario](https://docs.e-middleware.com/).
@@ -16,7 +16,7 @@ Acá encontrará únicamente los **servicios públicos**: los que exponen una in
 
 ***
 
-## Servicios públicos
+## APIs para integradores
 
 ### 🔹 Public-API
 
@@ -28,28 +28,29 @@ El servicio de integración principal. Permite consultar órdenes, crear product
 
 ### 🔹 Webhook-API
 
-Recibe las notificaciones que las plataformas externas envían al middleware —cambios de estado, nuevas órdenes, eventos de mensajería— y las traduce a acciones internas. Es el sentido inverso de Public-API: en lugar de que usted consulte, la plataforma avisa.
+Recibe notificaciones de MercadoLibre y mensajes de WhatsApp/Meta. Las operaciones posteriores se ejecutan de forma asíncrona; la lista de rutas refleja el contrato actual.
 
 | Endpoint | Para qué |
 | --- | --- |
-| `POST /v3/callback/{connector_uid}` | Callback genérico de un conector |
 | `POST /v3/callback/mercadolibre` | Notificaciones de MercadoLibre |
-| `GET`/`POST` `/v1/meta/whatsapp` | Verificación y recepción de mensajes de WhatsApp |
+| `GET` · `POST` `/v1/meta/whatsapp/{connector_uid}` | Verificación y recepción de mensajes de WhatsApp |
 
-> Documentación detallada en preparación.
+La referencia de payloads por plataforma está en preparación. El contrato publicado por el servicio está disponible en `/docs.json` y `/docs.yaml` en su host.
+
+## API interna
 
 ### 🔹 Control-API
 
-La API de administración del middleware: configuración de tiendas, conectores, atributos y catálogos. La consume el panel de administración.
+Control-API es consumida por los frontends AMS para administrar usuarios, clientes, roles, conectores y catálogos. No es la API de integración para sistemas externos.
 
-> Documentación detallada en preparación.
+Su especificación OpenAPI (`/docs.json` y `/docs.yaml`) se sirve desde el host configurado para el ambiente. Solicite al equipo de E-MW la URL y el acceso.
 
 ***
 
 ## Antes de empezar
 
-1. Pida al equipo de E-MW el **token de su conector** y la **URL de su cuenta**.
+1. Para Public-API, pida al equipo de E-MW el **token de su conector** y la **URL de su cuenta**.
 2. Lea la [guía de autenticación](public-api/autenticacion.md).
 3. Pruebe contra el entorno de pruebas antes de apuntar a producción.
 
-Todas las referencias de endpoints de esta documentación se generan desde la **especificación OpenAPI** publicada por cada servicio, así que reflejan siempre el contrato vigente.
+Las guías combinan referencias OpenAPI con explicaciones de uso mantenidas manualmente. Revise la especificación publicada por el servicio antes de integrar cambios recientes.

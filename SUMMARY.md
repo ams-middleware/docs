@@ -20,4 +20,4 @@
 
 ## Control API
 
-* [Intro](control-api/intro.md)
+* [API interna: alcance y especificación](control-api/intro.md)
